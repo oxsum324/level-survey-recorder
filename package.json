@@ -1,0 +1,9 @@
+{
+  "name": "level-survey-recorder",
+  "version": "0.7.9",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test app.test.js audit.test.js calc.test.js case-safety.test.js exif.test.js integrity.test.js observation.test.js pdf-pages.test.js store.test.js sw.test.js"
+  }
+}
